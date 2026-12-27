@@ -20,7 +20,7 @@ class KundliApp extends StatelessWidget {
     return AppScope(
       model: model,
       child: UiApp(
-        title: 'Kundli',
+        title: 'Zodiac',
         accent: const Color(0xFF5B3FA6), // deep indigo
         home: const HomeScreen(),
       ),
