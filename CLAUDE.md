@@ -1,4 +1,4 @@
-# Zodiac (package: kundli / com.itsash.kundli)
+# Kundli (package: kundli / com.itsash.kundli)
 
 Offline Vedic birth chart and Guna Milan marriage matching. Profiles (name,
 date, time, place, time zone) are saved on the phone. No backend; INTERNET is
@@ -48,9 +48,9 @@ used only by the update check in Settings.
 
 ## Release (Ash Store)
 
-- `store.json` (id `kundli`, repo its-ash/zodiac), `store.mk`, `index.html` +
-  `CNAME` (`zodiac.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `store.json` (id `kundli`, repo its-ash/kundli), `store.mk`, `index.html` +
+  `CNAME` (`kundli.itsash.in`). See `../ash-store/store-kit/STORE.md`.
 - `make deploy` = bump version -> build -> commit, tag, push, GitHub release
-  with `zodiac.apk`. Never create releases by hand.
+  with `kundli.apk`. Never create releases by hand.
 - Do not edit `store.mk` here; edit `../ash-store/store-kit/store.mk`, then run
   `make store-sync` at the workspace root.

@@ -1,4 +1,4 @@
-STORE_ID := zodiac
+STORE_ID := kundli
 
 .PHONY: run build clean test
 
@@ -16,10 +16,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/kundli.apk
+EXTRA_ASSETS := dist/zodiac.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/kundli.apk
+	@mkdir -p dist && cp "$(APK)" dist/zodiac.apk
 
 include store.mk

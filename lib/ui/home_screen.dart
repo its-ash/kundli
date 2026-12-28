@@ -21,7 +21,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return UiShell(
       appBar: UiAppBar(
-        title: 'Zodiac',
+        title: 'Kundli',
         actions: [
           UiIconButton(
             Icons.settings_rounded,

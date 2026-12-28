@@ -32,7 +32,7 @@ class SettingsScreen extends StatelessWidget {
           const UiGap(UiSpace.lg),
           const UiAppearanceSection(),
           const UiGap(UiSpace.lg),
-          const UiUpdateSection(storeId: 'zodiac'),
+          const UiUpdateSection(storeId: 'kundli'),
         ],
       ),
     );

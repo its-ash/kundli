@@ -1,8 +1,8 @@
-# Zodiac
+# Kundli
 
 Offline Vedic birth chart and Guna Milan marriage matching, North and South Indian styles.
 
-**[Website](https://zodiac.itsash.in)** · **[Download APK](https://github.com/its-ash/zodiac/releases/latest/download/zodiac.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://kundli.itsash.in)** · **[Download APK](https://github.com/its-ash/kundli/releases/latest/download/kundli.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -14,12 +14,12 @@ Offline Vedic birth chart and Guna Milan marriage matching, North and South Indi
 - **English with Sanskrit names**, light mode by default with Dark and System in Settings.
 - **Offline and private**: everything is calculated on your phone. The only network call is the update check in Settings.
 
-Zodiac follows traditional methods. It is guidance from tradition, not certainty.
+Kundli follows traditional methods. It is guidance from tradition, not certainty.
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Zodiac from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/zodiac/releases/latest/download/zodiac.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Kundli from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/kundli/releases/latest/download/kundli.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later.
 
@@ -42,7 +42,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `zodiac.apk`. Ash Store and the website pick up the new
+a GitHub release with `kundli.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout
